@@ -76,8 +76,6 @@ python -m eval.eval_xian_visloc_same_area
 python -m eval.eval_university1652
 ```
 
-Use `--data-root` to specify a dataset location. For XIAN-VisLoc, pass the `Xian` directory for same-area evaluation or the `Weinan` directory for cross-area evaluation. Use `--device cpu` or `--device cuda:0` to choose a device. Run `python -m eval --help` to list the benchmarks supported by the unified evaluation command.
-
 ## Citation
 
 ```bibtex
