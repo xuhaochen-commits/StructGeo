@@ -1,10 +1,30 @@
-# StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization
+<h3 align="center">StructGeo: Beyond Element Similarity via Scene Structure Consistency<br>for UAV-Satellite Geo-Localization</h3>
 
-**Xuhao Chen, Zhiwei Wei, Zhang Yuanben, Mugen Peng, Wenjia Xu**
+<p align="center">
+  By Xuhao Chen<sup>1</sup>,&nbsp;
+  Zhiwei Wei<sup>2</sup>,&nbsp;
+  Zhang Yuanben<sup>3</sup>,&nbsp;
+  Mugen Peng<sup>1</sup>,&nbsp;
+  Wenjia Xu<sup>1,†</sup>
+</p>
 
-**AAAI 2027**
+<p align="center">
+  <sup>1</sup> State Key Laboratory of Networking and Switching Technology, Beijing University of Posts and Telecommunications<br>
+  <sup>2</sup> School of Geographic Sciences, Hunan Normal University<br>
+  <sup>3</sup> Aerospace Information Research Institute, Chinese Academy of Sciences
+</p>
 
-[Overview](#overview) · [Getting Started](#getting-started) · [Training](#training) · [Evaluation](#evaluation) · [Citation](#citation)
+<p align="center"><sup>†</sup> Corresponding author.</p>
+
+<p align="center"><strong>AAAI 2027</strong></p>
+
+<p align="center">
+  <a href="#overview">Overview</a> ·
+  <a href="#getting-started">Getting Started</a> ·
+  <a href="#training">Training</a> ·
+  <a href="#evaluation">Evaluation</a> ·
+  <a href="#citation">Citation</a>
+</p>
 
 ## News
 
