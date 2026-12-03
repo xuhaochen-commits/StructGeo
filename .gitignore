@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.idea/
+.vscode/
+*.swp
+*.log
+*.nohup.log
+
+# Heavy / generated artifacts
+/data/
+/checkpoint*/
+/logs/
+pretrained/
+results/
+*.pth
+*.pt
+*.ckpt
+gt_with_coords_latlon.json
+train_AAA.log
+
+# OS
+.DS_Store
+Thumbs.db
