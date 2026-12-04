@@ -16,7 +16,7 @@
 
 <p align="center"><sup>†</sup> Corresponding author.</p>
 
-<p align="center"><strong>AAAI 2027</strong></p>
+<p align="center"><strong>🎉🎉AAAI 2027🎉🎉</strong></p>
 
 <p align="center">
   <a href="#overview">Overview</a> ·
@@ -28,7 +28,7 @@
 
 ## News
 
-- [Dec 3, 2026]StructGeo was accepted to **AAAI 2027** 🎉
+- [Dec 3, 2026]: StructGeo was accepted to **AAAI 2027** 🎉
 
 ## Overview
 
