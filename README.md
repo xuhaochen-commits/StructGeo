@@ -28,8 +28,7 @@
 
 ## News
 
-- StructGeo was accepted to **AAAI 2027**. 🎉
-- The model implementation, training scripts, and evaluation scripts are available in this repository.
+- [Dec 3, 2026]StructGeo was accepted to **AAAI 2027** 🎉
 
 ## Overview
 
