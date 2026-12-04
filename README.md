@@ -28,7 +28,7 @@
 
 ## News
 
-- [Dec 3, 2026]: StructGeo was accepted to **AAAI 2027** 🎉
+- [Dec 1, 2026]: StructGeo was accepted to **AAAI 2027** 🎉
 
 ## Overview
 
@@ -65,7 +65,7 @@ XIAN-VisLoc training uses prepared AMS and CMS tiles. The dataset and preprocess
 
 ## Training
 
-The default full-model preset is `groupcv_v6_glr`. It uses Weighted InfoNCE (WInfoNCE) on the fused retrieval descriptors and SCCL on the structural components.
+The following scripts are provided for different datasets and evaluation protocols.
 
 ```bash
 python -m train.train_gta_cross_area
