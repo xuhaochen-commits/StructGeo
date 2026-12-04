@@ -3,7 +3,7 @@
 <p align="center">
   By Xuhao Chen<sup>1</sup>,&nbsp;
   Zhiwei Wei<sup>2</sup>,&nbsp;
-  Zhang Yuanben<sup>3</sup>,&nbsp;
+  Yuanben Zhang<sup>3</sup>,&nbsp;
   Mugen Peng<sup>1</sup>,&nbsp;
   Wenjia Xu<sup>1,†</sup>
 </p>
